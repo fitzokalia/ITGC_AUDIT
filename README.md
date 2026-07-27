@@ -1,4 +1,4 @@
-Le premier projet
+First projet
 
 *Automated IT General Controls (ITGC) Compliance Auditor*
 - The Concept: Create a lightweight Python script or PowerShell automation tool that checks Windows/Linux system configurations against standard security benchmarks (e.g., CIS Benchmarks or ISO 27001 controls).
